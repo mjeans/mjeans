@@ -2,7 +2,7 @@
 
 **Quantitative research scientist working across nutrition, public health, education, and program evaluation.** PhD in Nutritional Sciences; PMP-certified project leadership.
 
-I turn complex data into evidence people can inspect, reproduce, and use. My work connects statistical reasoning, reliable data workflows, and research delivery.
+When I [reproduced a national nutrition analysis in R](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/tidyverse/outputs/replication.md), I found that Python had counted 1,002 zero survey weights as positive. I [traced the discrepancy to the file reader](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/CHANGELOG.md) and checked a second eligibility rule. The primary estimates held up; the [stricter rule](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/outputs/report.md#sensitivity-to-the-daily-energy-rule) excluded three adults.
 
 [Explore by role](PORTFOLIO.md) · [Full project catalog and research background](BACKGROUND.md) · [Publications](https://www.ncbi.nlm.nih.gov/myncbi/matthew.jeans.1/bibliography/public/)
 
