@@ -14,11 +14,12 @@ First author of the [TX Sprouts food-processing analysis](https://doi.org/10.101
 
 [Citable software archive: Public Health Methods Lab v1.1.0](https://doi.org/10.5281/zenodo.24267623) preserves the tested nutrition ML benchmark, simulation study, and research briefs. This is a software archive, not a peer-reviewed publication.
 
-## Four starting points
+## Selected projects
 
 | Focus | Inspect the evidence |
 |---|---|
 | **Nutrition, epidemiology, and machine learning** | [NHANES survey analysis](https://github.com/mjeans/nhanes-nutrition-survey-analysis) · [Nutrition ML benchmark](https://github.com/mjeans/public-health-methods-lab/tree/main/projects/nutrition-machine-learning) · [Three-page research brief](https://github.com/mjeans/public-health-methods-lab/blob/main/projects/nutrition-machine-learning/output/pdf/nutrition-ml-research-brief.pdf) |
+| **Biostatistics and survival analysis** | [Transplant-free survival in the Mayo PBC trial](https://github.com/mjeans/survival-analysis-pbc) · Kaplan–Meier curves, Cox regression and competing risks in R for 312 randomized participants |
 | **Statistical judgment under difficult assumptions** | [When Methods Fail](https://github.com/mjeans/public-health-methods-lab/tree/main/projects/methods-stress-test): 46,000 simulated datasets examining measurement error, missing outcomes, clustering, and confidence-interval coverage |
 | **Education analytics and decision support** | [Student-success dashboard](https://github.com/mjeans/student-success-operations-dashboard) · [Predictive modeling and input monitoring](https://github.com/mjeans/student-success-predictive-modeling) |
 | **Data management and evaluation operations** | [R/Stata administrative pipeline](https://github.com/mjeans/administrative-data-pipeline) · [Worked Stata enrollment example](https://github.com/mjeans/administrative-data-pipeline/tree/main/examples/stata-enrollment) |

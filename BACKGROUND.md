@@ -8,7 +8,7 @@ I turn complex data into evidence that is transparent enough to audit and practi
 
 ## Selected work samples
 
-[Explore the portfolio by role: nutrition, machine learning, evaluation, analytics, or research leadership](PORTFOLIO.md).
+[Explore the portfolio by role: nutrition, biostatistics, machine learning, evaluation, analytics, or research leadership](PORTFOLIO.md).
 
 - **Published nutrition research:** [TX Sprouts: unprocessed and ultra-processed food consumption](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375509/). As first author, I analyzed dietary recalls in Stata and prepared the figures for this 16-school randomized trial. The analysis accounted for students clustered within schools.
 - **Stata data management:** [Open the enrollment and service-revision do-file](https://github.com/mjeans/administrative-data-pipeline/blob/main/examples/stata-enrollment/stata_data_management_sample.do) · [See the worked examples](https://github.com/mjeans/administrative-data-pipeline/tree/main/examples/stata-enrollment). The synthetic sample reconciles overlapping enrollment periods and corrected visits, distinguishing zero use from incomplete reporting.
@@ -47,6 +47,7 @@ I turn complex data into evidence that is transparent enough to audit and practi
 
 | Project | What it demonstrates |
 |---|---|
+| [Transplant-Free Survival in the Mayo PBC Trial](https://github.com/mjeans/survival-analysis-pbc) | Reanalysis of 312 randomized participants in R: Kaplan–Meier curves, restricted mean survival time, Cox regression, proportional hazards diagnostics and competing risks |
 | [Public Health Methods Lab](https://github.com/mjeans/public-health-methods-lab) | Synthetic nutrition, surveillance, outbreak, and survival methods, plus a self-contained real-data nutrition ML benchmark with separate validation |
 | [Nutrition epidemiology case study](https://github.com/mjeans/public-health-methods-lab/blob/main/docs/nutrition-case-study.md) | Two-day dietary-recall averaging, energy-adjusted fiber and sodium density, completeness reporting, descriptive group contrasts, uncertainty, and measurement-error boundaries |
 | [Quasi-experimental program evaluation](https://github.com/mjeans/quasi-experimental-program-evaluation) | Propensity-score matching and weighting, common-support and balance diagnostics, clustered inference, regression adjustment, and sensitivity across estimators |
