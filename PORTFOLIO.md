@@ -10,6 +10,14 @@ Start with my [first-author TX Sprouts paper](https://pmc.ncbi.nlm.nih.gov/artic
 
 **A useful review question:** What population and measurement window does an estimate represent? Two recalls are not usual intake, and descriptive associations do not identify a dietary intervention effect.
 
+## Biostatistics and survival analysis
+
+In [Transplant-free survival in the Mayo PBC trial](https://github.com/mjeans/survival-analysis-pbc), I ask how to count a liver transplant that happens before death. I use Kaplan–Meier curves and restricted mean survival time to compare time alive without transplant, then separate death and transplant probabilities with the Aalen–Johansen estimator.
+
+**Look for:** the [Cox models and proportional hazards checks](https://github.com/mjeans/survival-analysis-pbc/blob/main/outputs/results.md#cox-models-over-full-follow-up) and [independent calculations](https://github.com/mjeans/survival-analysis-pbc/blob/main/tests/validate.R) that reconstruct the estimates from risk sets.
+
+**A useful review question:** Why can two groups have nearly identical survival at five years but different average time alive without a transplant over those five years?
+
 ## Machine learning across nutrition and education
 
 Start with the [nutrition ML benchmark](https://github.com/mjeans/public-health-methods-lab/tree/main/projects/nutrition-machine-learning) for a real-data example linking my nutritional sciences background to predictive modeling. It develops models on NHANES 2015–2016 and evaluates them on 2017–2018, comparing body/demographic measurements with and without dietary summaries.
