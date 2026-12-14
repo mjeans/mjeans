@@ -21,6 +21,8 @@ I turn complex data into evidence that is transparent enough to audit and practi
 
 **Public health, nutrition, and biostatistics.** A reproducible Python analysis of deidentified NHANES 2017–2018 public-use dietary data. It demonstrates two-day dietary measurement, complex-survey weighting and domain estimation, Taylor-linearized uncertainty, missing-data reporting, descriptive regression, unit tests, deterministic outputs, and scheduled validation.
 
+The [R/tidyverse companion](https://github.com/mjeans/nhanes-nutrition-survey-analysis/tree/main/tidyverse) independently reproduces the 12-row nutrient-density table from the public files with dplyr, tidyr and survey. A ggplot2 figure shows the estimates and confidence intervals by age and sex.
+
 [Executed analysis and sensitivity report](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/outputs/report.md) · [Methods and limitations](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/docs/methods.md)
 
 ### [Nutrition and Machine Learning](https://github.com/mjeans/public-health-methods-lab/tree/main/projects/nutrition-machine-learning)

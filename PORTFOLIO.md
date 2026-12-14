@@ -6,6 +6,8 @@ My work spans nutritional sciences, public health, education, quantitative evalu
 
 Start with my [first-author TX Sprouts paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375509/), then inspect the [executed NHANES nutrition analysis](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/outputs/report.md). The paper represents published research; the repository is a separate portfolio analysis of CDC public-use data.
 
+**R and the tidyverse:** My [independent NHANES replication](https://github.com/mjeans/nhanes-nutrition-survey-analysis/tree/main/tidyverse) joins three CDC files with `dplyr`, reshapes paired recalls with `tidyr`, and visualizes [survey-weighted means and 95% confidence intervals](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/tidyverse/outputs/nutrient-density.svg) with `ggplot2`. All 84 numeric cells match the Python table at its published precision. The [sensitivity analysis](https://github.com/mjeans/nhanes-nutrition-survey-analysis/blob/main/tidyverse/outputs/replication.md#sensitivity-to-a-zero-energy-day) shows why I checked how the two languages read zeros.
+
 **Look for:** two-day dietary measurement, energy adjustment, appropriate survey weights, domain estimates, uncertainty, and explicit cohort/missingness accounting. The [Public Health Methods Lab](https://github.com/mjeans/public-health-methods-lab) complements this with synthetic age-standardization, outbreak, surveillance, survival, and nutrition examples.
 
 **A useful review question:** What population and measurement window does an estimate represent? Two recalls are not usual intake, and descriptive associations do not identify a dietary intervention effect.
